@@ -1,4 +1,3 @@
-
 try:
     file = open("Journal.txt","x")
 except FileExistsError:
@@ -67,3 +66,4 @@ while True:
             print("Output:\nThank you for using Personal Journal Manager.Goodbye!")
         case _:
             print("\nOutput:\nInvalid option. Please select a valid option from the menu.")
+            break
